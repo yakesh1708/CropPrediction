@@ -1,0 +1,85 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+
+    android:background="@drawable/fbg" >
+
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_alignLeft="@+id/addbtn"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="26dp"
+        android:text="USER MENU"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="#FFFFFF"
+        android:textSize="25dp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/logoutbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/weatherbtn"
+        android:layout_alignLeft="@+id/weatherbtn"
+        android:layout_marginTop="14dp"
+        android:text="Logout"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/weatherbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/chatbtn"
+        android:layout_alignLeft="@+id/chatbtn"
+        android:layout_marginTop="14dp"
+        android:text="Weather Report"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/chatbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/predictbtn"
+        android:layout_alignLeft="@+id/predictbtn"
+        android:layout_marginTop="14dp"
+        android:text="Chatbot"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/addbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/textView1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="41dp"
+        android:text="Add Land"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/viewbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/addbtn"
+        android:layout_below="@+id/addbtn"
+        android:layout_marginTop="14dp"
+        android:text="Suggestions"
+        android:textSize="25sp" />
+
+    <Button
+        android:id="@+id/predictbtn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/viewbtn"
+        android:layout_alignLeft="@+id/viewbtn"
+        android:layout_marginTop="14dp"
+        android:text="Prediction"
+        android:textSize="25sp" />
+
+</RelativeLayout>

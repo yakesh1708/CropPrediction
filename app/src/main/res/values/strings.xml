@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">CropPrediction</string>
+    <string name="message">Message</string>
+
+    <string name="send">Send</string>
+</resources>

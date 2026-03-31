@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/activity_home.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/activity_main.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/admin_addcrop.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/chatbot_main.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/user_main.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/user_predictcrop.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudio23/CropPrediction/app/src/main/res/layout/weather.xml" value="0.20416666666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/activity_home.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/activity_main.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/admin_addcrop.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/admin_login.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/admin_main.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/adminview_landlist.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/adminview_landreport.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/chatbot_main.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/message.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/messsagelist.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_addland.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_login.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_main.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_predictcrop.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_register.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/user_view.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/userview_suggest.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/userview_suggestlist.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/userview_suggestreport.xml" value="0.19010416666666666" />
+        <entry key="..\:/E/AndroidStudioNet/2023/CropPrediction/app/src/main/res/layout/weather.xml" value="0.19010416666666666" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
